@@ -1,0 +1,1 @@
+the relationship between the entities and the miro board diagram at https://miro.com/app/board/uXjVH7micLs=/# to have a visual understanding.
