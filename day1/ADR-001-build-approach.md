@@ -1,0 +1,5 @@
+- Status: Accepted
+- Decision: database-first
+- Context: because FleetLink has long running program and alot of intecrate ruled and dependencies
+- Consequences: we should watch fior the relationship not breaking and all the entities are in place before we start 
+- When we would decide differently: if it is only a POC
